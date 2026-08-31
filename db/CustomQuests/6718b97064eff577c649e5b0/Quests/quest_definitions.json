@@ -1691,7 +1691,7 @@
             "dynamicLocale": false,
             "type": "Elimination",
             "doNotResetIfCounterCompleted": false,
-            "value": "20",
+            "value": "10",
             "visibilityConditions": []
         }
       ],
@@ -1847,7 +1847,7 @@
             "dynamicLocale": false,
             "type": "Elimination",
             "doNotResetIfCounterCompleted": false,
-            "value": "20",
+            "value": "10",
             "visibilityConditions": []
         }
       ],
